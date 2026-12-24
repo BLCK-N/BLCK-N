@@ -65,7 +65,7 @@
 </p>
 
 <p align="center">
-  <a href="LIEN_INVITATION_DISCORD">
+  <a href="https://discord.gg/MCzrs4sTMW">
     <img src="https://img.shields.io/badge/BLACK%20NOCHE-%232C2F33.svg?style=for-the-badge&logo=discord&logoColor=white"/>
   </a>
 </p>
